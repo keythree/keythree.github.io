@@ -151,6 +151,32 @@
       color: var(--games);
     }
 
+    .game-kinds {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 16px;
+    }
+
+    .game-kind {
+      display: inline-flex;
+      align-items: center;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 650;
+    }
+
+    .game-kind-casual {
+      background: var(--games-soft);
+      color: var(--games);
+    }
+
+    .game-kind-math {
+      background: var(--notes-soft);
+      color: var(--notes);
+    }
+
     .entry h2 {
       margin: 0 0 10px;
       font-size: 1.55rem;
@@ -213,7 +239,7 @@
     <header>
       <p class="kicker">keythree.github.io</p>
       <h1>选择要进入的站点</h1>
-      <p class="lead">这里是入口页。学习笔记收录能照着做的中文说明；游戏是浏览器里就能打开的小作品。</p>
+      <p class="lead">这里是入口页。学习笔记收录能照着做的中文说明；游戏分成休闲小游戏和一年级数学，打开就能玩。</p>
     </header>
 
     <main class="entries">
@@ -227,7 +253,11 @@
       <a class="entry entry-games" href="/game/">
         <span class="badge">游戏</span>
         <h2>游戏</h2>
-        <p>一组在浏览器中运行的小游戏。打开即可试玩，适合短暂休息或随手体验。</p>
+        <p>休闲小游戏适合随手开一局；一年级数学游戏边玩边练口算。</p>
+        <span class="game-kinds">
+          <span class="game-kind game-kind-casual">休闲小游戏</span>
+          <span class="game-kind game-kind-math">一年级数学</span>
+        </span>
         <span class="go">进入游戏 →</span>
       </a>
     </main>
